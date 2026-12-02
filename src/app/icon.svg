@@ -1,0 +1,12 @@
+<svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="36" height="36" rx="10" fill="url(#amhGrad)" />
+  <path d="M18 6L29.5 29H23.5L18 17.5L12.5 29H6.5L18 6Z" fill="white" />
+  <path d="M14.5 24H21.5L18 17L14.5 24Z" fill="#0E0F13" fill-opacity="0.85" />
+  <circle cx="28" cy="9" r="2.2" fill="#FFE0CC" />
+  <defs>
+    <linearGradient id="amhGrad" x1="0" y1="0" x2="36" y2="36" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FF6A14" />
+      <stop offset="1" stop-color="#E63E00" />
+    </linearGradient>
+  </defs>
+</svg>
